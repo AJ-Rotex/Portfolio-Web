@@ -33,11 +33,11 @@ const Header = () => {
           }}
           className="flex items-center"
         >
-          <div className="h-10 w-10 rounded-xl bg-gradient-to-r from-gray-50 to-gray-100 flex items-center justify-center text-cyan-600 font-bold text-xl mr-3">
-            A
+          <div className="h-20 w-20 rounded-xl flex items-center justify-center text-cyan-600 font-bold text-xl">
+            <img src="Logo.svg" alt="" />
           </div>
 
-          <span className="text-xl font-bold bg-gradient-to-r from-gray-300 to-gray-500 bg-clip-text text-transparent ">
+          <span className="text-xl font-bold bg-gradient-to-r from-gray-100 to-gray-100 bg-clip-text text-transparent ">
             Arshin.Dev
           </span>
         </motion.div>
